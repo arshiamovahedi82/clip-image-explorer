@@ -1,0 +1,3 @@
+model,index,ms_per_query,R@1,R@5,R@10
+clip-vit-b32,flat,0.034,30.36,54.78,66.09
+clip-vit-b32,hnsw,0.037,30.21,54.48,65.73

@@ -1,0 +1,17 @@
+# NOTE: install PyTorch FIRST with the CUDA 12.8 build (needed for RTX 50-series / Blackwell):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+numpy
+pandas
+pillow
+tqdm
+pyyaml
+scikit-learn
+transformers>=4.50
+open_clip_torch
+faiss-cpu
+umap-learn
+hdbscan
+plotly
+gradio
+requests
+imagehash

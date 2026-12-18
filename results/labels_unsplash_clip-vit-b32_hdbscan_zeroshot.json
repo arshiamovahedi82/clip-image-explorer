@@ -1,0 +1,546 @@
+{
+  "0": {
+    "name": "cat",
+    "alternatives": [
+      "wild animal",
+      "minimal background"
+    ],
+    "size": 261
+  },
+  "1": {
+    "name": "stars and night sky",
+    "alternatives": [
+      "mountains",
+      "winter snow"
+    ],
+    "size": 86
+  },
+  "2": {
+    "name": "stars and night sky",
+    "alternatives": [
+      "minimal background",
+      "fireworks"
+    ],
+    "size": 649
+  },
+  "3": {
+    "name": "minimal background",
+    "alternatives": [
+      "stars and night sky",
+      "smartphone"
+    ],
+    "size": 134
+  },
+  "4": {
+    "name": "dog",
+    "alternatives": [
+      "minimal background",
+      "wild animal"
+    ],
+    "size": 537
+  },
+  "5": {
+    "name": "wild animal",
+    "alternatives": [
+      "minimal background",
+      "forest"
+    ],
+    "size": 219
+  },
+  "6": {
+    "name": "bird",
+    "alternatives": [
+      "minimal background",
+      "wild animal"
+    ],
+    "size": 416
+  },
+  "7": {
+    "name": "wild animal",
+    "alternatives": [
+      "bird",
+      "yoga"
+    ],
+    "size": 68
+  },
+  "8": {
+    "name": "wild animal",
+    "alternatives": [
+      "minimal background",
+      "child"
+    ],
+    "size": 89
+  },
+  "9": {
+    "name": "wild animal",
+    "alternatives": [
+      "forest",
+      "running"
+    ],
+    "size": 111
+  },
+  "10": {
+    "name": "wild animal",
+    "alternatives": [
+      "cat",
+      "minimal background"
+    ],
+    "size": 68
+  },
+  "11": {
+    "name": "wild animal",
+    "alternatives": [
+      "horse",
+      "yoga"
+    ],
+    "size": 94
+  },
+  "12": {
+    "name": "horse",
+    "alternatives": [
+      "wild animal",
+      "minimal background"
+    ],
+    "size": 118
+  },
+  "13": {
+    "name": "horse",
+    "alternatives": [
+      "wild animal",
+      "minimal background"
+    ],
+    "size": 85
+  },
+  "14": {
+    "name": "fireworks",
+    "alternatives": [
+      "minimal background",
+      "forest"
+    ],
+    "size": 131
+  },
+  "15": {
+    "name": "minimal background",
+    "alternatives": [
+      "neon lights",
+      "jewelry"
+    ],
+    "size": 176
+  },
+  "16": {
+    "name": "wild animal",
+    "alternatives": [
+      "minimal background",
+      "boat"
+    ],
+    "size": 206
+  },
+  "17": {
+    "name": "waterfall",
+    "alternatives": [
+      "forest",
+      "bridge"
+    ],
+    "size": 228
+  },
+  "18": {
+    "name": "waterfall",
+    "alternatives": [
+      "minimal background",
+      "fog"
+    ],
+    "size": 99
+  },
+  "19": {
+    "name": "snowy mountain landscape",
+    "alternatives": [
+      "winter snow",
+      "mountains"
+    ],
+    "size": 184
+  },
+  "20": {
+    "name": "minimal background",
+    "alternatives": [
+      "wild animal",
+      "macro photography of a plant"
+    ],
+    "size": 109
+  },
+  "21": {
+    "name": "desert dunes",
+    "alternatives": [
+      "mountains",
+      "minimal background"
+    ],
+    "size": 240
+  },
+  "22": {
+    "name": "aerial view",
+    "alternatives": [
+      "desert dunes",
+      "mountains"
+    ],
+    "size": 123
+  },
+  "23": {
+    "name": "flowers",
+    "alternatives": [
+      "minimal background",
+      "macro photography of a plant"
+    ],
+    "size": 45
+  },
+  "24": {
+    "name": "desert dunes",
+    "alternatives": [
+      "abstract texture",
+      "minimal background"
+    ],
+    "size": 58
+  },
+  "25": {
+    "name": "desert dunes",
+    "alternatives": [
+      "minimal background",
+      "running"
+    ],
+    "size": 113
+  },
+  "26": {
+    "name": "aerial view",
+    "alternatives": [
+      "forest",
+      "road and car"
+    ],
+    "size": 173
+  },
+  "27": {
+    "name": "minimal background",
+    "alternatives": [
+      "pattern and geometry",
+      "interior design"
+    ],
+    "size": 62
+  },
+  "28": {
+    "name": "winter snow",
+    "alternatives": [
+      "minimal background",
+      "macro photography of a plant"
+    ],
+    "size": 94
+  },
+  "29": {
+    "name": "tree in autumn",
+    "alternatives": [
+      "minimal background",
+      "forest"
+    ],
+    "size": 159
+  },
+  "30": {
+    "name": "flowers",
+    "alternatives": [
+      "minimal background",
+      "macro photography of a plant"
+    ],
+    "size": 58
+  },
+  "31": {
+    "name": "minimal background",
+    "alternatives": [
+      "beach and ocean",
+      "forest"
+    ],
+    "size": 183
+  },
+  "32": {
+    "name": "forest",
+    "alternatives": [
+      "abstract texture",
+      "tools and craft"
+    ],
+    "size": 41
+  },
+  "33": {
+    "name": "mountains",
+    "alternatives": [
+      "snowy mountain landscape",
+      "forest"
+    ],
+    "size": 58
+  },
+  "34": {
+    "name": "abstract texture",
+    "alternatives": [
+      "minimal background",
+      "forest"
+    ],
+    "size": 72
+  },
+  "35": {
+    "name": "macro photography of a plant",
+    "alternatives": [
+      "minimal background",
+      "forest"
+    ],
+    "size": 332
+  },
+  "36": {
+    "name": "farm field",
+    "alternatives": [
+      "minimal background",
+      "running"
+    ],
+    "size": 201
+  },
+  "37": {
+    "name": "forest",
+    "alternatives": [
+      "running",
+      "fog"
+    ],
+    "size": 468
+  },
+  "38": {
+    "name": "flowers",
+    "alternatives": [
+      "minimal background",
+      "tree in autumn"
+    ],
+    "size": 188
+  },
+  "39": {
+    "name": "flowers",
+    "alternatives": [
+      "macro photography of a plant",
+      "minimal background"
+    ],
+    "size": 127
+  },
+  "40": {
+    "name": "winter snow",
+    "alternatives": [
+      "snowy mountain landscape",
+      "forest"
+    ],
+    "size": 256
+  },
+  "41": {
+    "name": "flowers",
+    "alternatives": [
+      "macro photography of a plant",
+      "minimal background"
+    ],
+    "size": 50
+  },
+  "42": {
+    "name": "rain and umbrella",
+    "alternatives": [
+      "minimal background",
+      "fog"
+    ],
+    "size": 49
+  },
+  "43": {
+    "name": "abstract texture",
+    "alternatives": [
+      "minimal background",
+      "coffee cup"
+    ],
+    "size": 116
+  },
+  "44": {
+    "name": "fashion model",
+    "alternatives": [
+      "minimal background",
+      "portrait of a person"
+    ],
+    "size": 206
+  },
+  "45": {
+    "name": "fruit and vegetables",
+    "alternatives": [
+      "minimal background",
+      "food on a plate"
+    ],
+    "size": 56
+  },
+  "46": {
+    "name": "minimal background",
+    "alternatives": [
+      "mountains",
+      "running"
+    ],
+    "size": 129
+  },
+  "47": {
+    "name": "minimal background",
+    "alternatives": [
+      "street photography",
+      "portrait of a person"
+    ],
+    "size": 54
+  },
+  "48": {
+    "name": "forest",
+    "alternatives": [
+      "fog",
+      "mountains"
+    ],
+    "size": 146
+  },
+  "49": {
+    "name": "macro photography of a plant",
+    "alternatives": [
+      "minimal background",
+      "flowers"
+    ],
+    "size": 72
+  },
+  "50": {
+    "name": "minimal background",
+    "alternatives": [
+      "interior design",
+      "macro photography of a plant"
+    ],
+    "size": 100
+  },
+  "51": {
+    "name": "modern architecture",
+    "alternatives": [
+      "pattern and geometry",
+      "sculpture"
+    ],
+    "size": 88
+  },
+  "52": {
+    "name": "city skyline at night",
+    "alternatives": [
+      "modern architecture",
+      "aerial view"
+    ],
+    "size": 172
+  },
+  "53": {
+    "name": "flowers",
+    "alternatives": [
+      "wedding",
+      "minimal background"
+    ],
+    "size": 154
+  },
+  "54": {
+    "name": "flowers",
+    "alternatives": [
+      "minimal background",
+      "macro photography of a plant"
+    ],
+    "size": 176
+  },
+  "55": {
+    "name": "road and car",
+    "alternatives": [
+      "mountains",
+      "running"
+    ],
+    "size": 60
+  },
+  "56": {
+    "name": "beach and ocean",
+    "alternatives": [
+      "aerial view",
+      "boat"
+    ],
+    "size": 345
+  },
+  "57": {
+    "name": "mountains",
+    "alternatives": [
+      "snowy mountain landscape",
+      "village"
+    ],
+    "size": 49
+  },
+  "58": {
+    "name": "mountains",
+    "alternatives": [
+      "lake reflection",
+      "snowy mountain landscape"
+    ],
+    "size": 203
+  },
+  "59": {
+    "name": "beach and ocean",
+    "alternatives": [
+      "minimal background",
+      "boat"
+    ],
+    "size": 104
+  },
+  "60": {
+    "name": "boat",
+    "alternatives": [
+      "minimal background",
+      "abstract texture"
+    ],
+    "size": 77
+  },
+  "61": {
+    "name": "beach and ocean",
+    "alternatives": [
+      "sunset over the sea",
+      "bridge"
+    ],
+    "size": 258
+  },
+  "62": {
+    "name": "beach and ocean",
+    "alternatives": [
+      "boat",
+      "running"
+    ],
+    "size": 54
+  },
+  "63": {
+    "name": "sunset over the sea",
+    "alternatives": [
+      "beach and ocean",
+      "minimal background"
+    ],
+    "size": 277
+  },
+  "64": {
+    "name": "sky and clouds",
+    "alternatives": [
+      "minimal background",
+      "mountains"
+    ],
+    "size": 331
+  },
+  "65": {
+    "name": "mountains",
+    "alternatives": [
+      "snowy mountain landscape",
+      "fog"
+    ],
+    "size": 87
+  },
+  "66": {
+    "name": "mountains",
+    "alternatives": [
+      "snowy mountain landscape",
+      "minimal background"
+    ],
+    "size": 290
+  },
+  "67": {
+    "name": "mountains",
+    "alternatives": [
+      "snowy mountain landscape",
+      "forest"
+    ],
+    "size": 53
+  }
+}

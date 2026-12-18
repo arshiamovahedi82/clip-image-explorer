@@ -1,0 +1,29 @@
+seed: 42
+
+paths:
+  images_dir: data/images
+  meta_csv: data/metadata.csv
+  embeddings_dir: results/embeddings
+  results_dir: results
+
+embedding:
+  # Any key from src/embed.py::MODELS
+  model: clip-vit-b32
+  batch_size: 32
+  fp16: true
+  num_workers: 0
+
+umap:
+  n_components_cluster: 10
+  n_components_vis: 2
+  n_neighbors: 30
+  min_dist: 0.0
+  metric: cosine
+
+hdbscan:
+  min_cluster_size: 40
+  min_samples: 10
+
+search:
+  top_k: 12
+  index: flat # flat | hnsw

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+
+# datasets & large generated files (re-create with scripts/download_data.py)
+data/*
+!data/.gitkeep
+results/embeddings/
+results/*.npy
